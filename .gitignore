@@ -1,0 +1,4 @@
+bin/.setting/*.class
+src/main/java/com/officevisitor/util/
+build/
+src/main/java/com/officevisitor/util/

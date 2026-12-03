@@ -1,0 +1,191 @@
+
+/* ===== Global Styling ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f6fb;
+    color: #1e293b;
+}
+
+header {
+    background: linear-gradient(135deg, #142c54, #2563eb);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #dbeafe;
+}
+
+h2 {
+    color: #173567;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* ===== Cards ===== */
+.card {
+    background: white;
+    padding: 28px;
+    margin: 18px;
+    border-radius: 14px;
+    display: inline-block;
+    width: 240px;
+    vertical-align: top;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.card h3 {
+    color: #1e40af;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* ===== Buttons and Links ===== */
+a, button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+a:hover, button:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* ===== Forms ===== */
+form {
+    background: white;
+    width: 90%;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #334155;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* ===== Tables ===== */
+table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 25px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background: #1e3a8a;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover td {
+    background: #f1f5ff;
+}
+
+/* ===== Page headings ===== */
+.page-title {
+    text-align: center;
+    margin: 35px 0;
+}
+
+/* ===== Visitor Pass ===== */
+.pass-box {
+    max-width: 600px;
+    margin: 35px auto;
+    background: white;
+    padding: 35px;
+    border: 2px dashed #2563eb;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.pass-box p {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        width: 90%;
+        display: block;
+        margin: 15px auto;
+    }
+
+    form {
+        padding: 22px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
